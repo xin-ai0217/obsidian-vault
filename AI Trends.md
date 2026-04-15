@@ -543,7 +543,7 @@ _Criteria: (1) MVP-executable, solves a real pain point in a niche market (2) Lo
 
 ---
 
-### <span style="color: #FF9800">CodeTutor — AI-Powered Code Learning That Adapts to Your Mistakes</span>
+### CodeTutor — AI-Powered Code Learning That Adapts to Your Mistakes</span>
 **Problem:** pyre-code shows demand for ML coding practice (678 stars). But existing platforms give generic feedback. No code learning platform adapts to your specific mistakes and learning style.
 **Market:** Developers learning new languages/frameworks, bootcamp students, self-taught engineers.
 **Why now:** AI can finally understand *why* you make mistakes, not just *that* you made them. Personalization at scale is now possible.
@@ -552,7 +552,7 @@ _Criteria: (1) MVP-executable, solves a real pain point in a niche market (2) Lo
 
 ---
 
-### <span style="color: #FF9800">AgentAudit — Compliance and Security Auditing for AI Agents</span>
+### AgentAudit — Compliance and Security Auditing for AI Agents</span>
 **Problem:** As agents go into production (multica, ContextPool), companies need to audit them for security, compliance, and bias. But there's no "agent audit" tool — it's all manual.
 **Market:** Enterprises deploying AI agents in regulated industries (finance, healthcare, legal).
 **Why now:** Regulatory pressure is increasing. EU AI Act, SEC rules, and internal compliance teams all need agent auditing. The "SOC 2 for agents" opportunity is wide open.
@@ -561,9 +561,87 @@ _Criteria: (1) MVP-executable, solves a real pain point in a niche market (2) Lo
 
 ---
 
-### <span style="color: #FF9800">VibeFlow — Visual Workflow Builder for AI Agents</span>
+### VibeFlow — Visual Workflow Builder for AI Agents</span>
 **Problem:** deer-flow, hermes-agent, oh-my-claudecode — agent frameworks are multiplying. But there's no easy way to visualize and edit agent workflows. Developers are building complex agents in code, not visual diagrams.
 **Market:** Teams building AI agents who want to design, visualize, and iterate on agent workflows.
 **Why now:** Agent complexity is hitting a wall. Code-based workflow definition is hard to maintain. Visual tools exist for everything else (CI/CD, data pipelines) — agents need the same.
 **MVP hint:** Visual workflow builder: (1) Drag-and-drop agent nodes (2) Connect with logic branches (3) Test in sandbox. Free for individuals, $199/mo for teams.
 **Why this wins long-term:** Visual tooling always wins for complex systems. Be the "Figma for AI agents."
+
+## 📅 April 15, 2026
+
+### codeburn — Interactive TUI Dashboard for AI Coding Cost Observability
+> *"See where your AI coding tokens go. Interactive TUI dashboard for Claude Code, Codex, and Cursor cost observability."* — [AgentSeal/codeburn](https://github.com/AgentSeal/codeburn) · April 15, 2026 · 1,489 stars
+
+**💡 What this means:**
+- **In plain language:** A terminal dashboard that visualizes how much you're spending on AI coding tools — tracking token usage, cost per session, and efficiency metrics for Claude Code, Codex, and Cursor.
+- **For AI founders:** This is the "cost visibility" layer for AI coding. As AI coding becomes mainstream, developers need to understand their spending. The opportunity: build cost optimization tools that recommend which model/tool to use for specific tasks.
+
+### MOSS-TTS-Nano — Open-Source Multilingual Tiny Speech Generation Model
+> *"MOSS-TTS-Nano is an open-source multilingual tiny speech generation model from MOSI.AI and the OpenMOSS team. With only 0.1B parameters, it is designed for realtime speech generation, can run directly on CPU without a GPU."* — [OpenMOSS/MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) · April 15, 2026 · 975 stars
+
+**💡 What this means:**
+- **In plain language:** A tiny (0.1B parameters) text-to-speech model that runs on CPU in real-time — no GPU needed. Supports multiple languages and can be embedded in web apps, mobile apps, and edge devices.
+- **For AI founders:** On-device TTS is a massive opportunity. This proves you don't need expensive GPU infrastructure for speech. The angle: build vertical TTS solutions for accessibility, localization, or niche industries.
+
+### darwin-skill — Autonomous Skill Optimization for Claude Code
+> *"达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert."* — [alchaincyf/darwin-skill](https://github.com/alchaincyf/darwin-skill) · April 15, 2026 · 767 stars
+
+**💡 What this means:**
+- **In plain language:** An autonomous system that evolves your Claude Code skills — automatically evaluates, improves, tests, and either keeps or rolls back skill changes. Inspired by AutoML/AutoResearch patterns.
+- **For AI founders:** This is "skill AutoML" — the idea that skills can evolve autonomously. The opportunity: build skill marketplaces with automated optimization, or enterprise skill governance with compliance checking.
+
+### Figma for Agents — Design with AI Agents, Connected to Your Design System
+> *"Design with AI agents, connected to your design system"* — [Product Hunt](https://www.producthunt.com/products/figma-for-agents) · April 14, 2026 · 511 votes
+
+**💡 What this means:**
+- **In plain language:** Figma now lets you embed AI agents directly into your design workflow — agents that understand your design system, components, and can generate layouts, prototypes, or design variations automatically.
+- **For AI founders:** Design is moving from "AI-assisted" to "AI-driven." The opportunity: build vertical design agents for specific use cases (e.g., landing page generators, UI pattern libraries, accessibility checkers).
+
+### CatDoes v4 — AI Agent with Its Own Computer Builds Your Apps
+> *"An AI agent with its own computer builds your apps"* — [Product Hunt](https://www.producthunt.com/products/catdoes-2) · April 14, 2026 · 392 votes
+
+**💡 What this means:**
+- **In plain language:** An AI agent that operates its own virtual computer environment — it can open browsers, run terminals, install dependencies, and build complete applications without human intervention.
+- **For AI founders:** This is the "agent with tools" pattern maturing. The opportunity: build specialized agents for specific development workflows (mobile apps, backend services, data pipelines).
+
+### Ovren — Your AI Engineering Department That Ships Your Backlog
+> *"Your AI engineering department that ships your backlog"* — [Product Hunt](https://www.producthunt.com/products/ovren) · April 14, 2026 · 316 votes
+
+**💡 What this means:**
+- **In plain language:** An AI engineering team-as-a-service that takes your product backlog and ships working code — treating your feature requests as tickets that get implemented automatically.
+- **For AI founders:** This is the "AI dev team" abstraction. The opportunity: build vertical AI engineering for specific stacks (React, Shopify apps, WordPress plugins) with domain expertise built in.
+
+### FuseAI — The Agentic Sales Platform
+> *"The Agentic Sales Platform"* — [Product Hunt](https://www.producthunt.com/products/fuseai) · April 14, 2026 · 268 votes
+
+**💡 What this means:**
+- **In plain language:** A sales platform powered by AI agents that can prospect, qualify leads, send personalized outreach, and handle follow-ups — fully autonomous sales development.
+- **For AI founders:** Sales is the most proven agent use case. The opportunity: build vertical sales agents for specific industries (B2B SaaS, real estate, enterprise sales) with deep CRM and workflow integrations.
+
+---
+
+### <span style="color: #FF9800">AgentOps — Incident Management for AI Agents in Production</span>
+**Problem:** codeburn shows demand for cost observability, but there's no dedicated incident management for AI agents. When agents fail in production, there's no structured way to handle it — no on-call, no runbooks, no escalation.
+**Market:** Enterprises running AI agents in production who need reliability, incident response, and SLA management.
+**Why now:** Agent platforms are shipping to production, but incident management is 3 years behind. The "PagerDuty for agents" opportunity is wide open.
+**MVP hint:** Agent incident platform: (1) Detect agent failures (2) Auto-categorize severity (3) Suggest remediation actions (4) On-call escalation. $199/agent/month.
+**Why this wins long-term:** Production agents need operational rigor. Be the infrastructure layer that every enterprise agent platform integrates with.
+
+---
+
+### <span style="color: #FF9800">VoiceForge — Low-Latency Voice API for Real-Time Conversational AI</span>
+**Problem:** MOSS-TTS-Nano shows demand for lightweight on-device TTS, but there's no dedicated low-latency voice API for real-time conversational AI. Most voice APIs have 500ms+ latency.
+**Market:** Companies building real-time voice AI (customer service bots, AI companions, voice assistants).
+**Why now:** Real-time voice AI is exploding, but infrastructure is the bottleneck. Sub-200ms voice is the frontier.
+**MVP hint:** Low-latency voice API: (1) Sub-200ms TTS (2) Real-time STT (3) Voice activity detection. Pay-per-minute, $0.02/minute.
+**Why this wins long-term:** Voice is the next interface. Infrastructure moats are durable — better latency attracts more users, more data improves models.
+
+---
+
+### <span style="color: #FF9800">SkillGraph — Dependency Mapping and Visualization for AI Agent Skills</span>
+**Problem:** darwin-skill shows autonomous skill evolution, but there's no way to understand skill dependencies. When you modify one skill, what breaks? What's the relationship between skills?
+**Market:** Teams managing complex AI agent setups with many skills who need to understand dependencies and potential conflicts.
+**Why now:** Skills are multiplying, but dependency management is manual. Visual skill graphs are essential for production agent systems.
+**MVP hint:** Skill dependency visualization: (1) Auto-detect skill relationships (2) Visual dependency graph (3) Impact analysis before changes. $49/team/month.
+**Why this wins long-term:** Complex agent systems need architecture tools. Be the "architectural diagrams" for AI agent skills.
