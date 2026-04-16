@@ -621,27 +621,91 @@ _Criteria: (1) MVP-executable, solves a real pain point in a niche market (2) Lo
 
 ---
 
-### <span style="color: #FF9800">AgentOps — Incident Management for AI Agents in Production</span>
-**Problem:** codeburn shows demand for cost observability, but there's no dedicated incident management for AI agents. When agents fail in production, there's no structured way to handle it — no on-call, no runbooks, no escalation.
-**Market:** Enterprises running AI agents in production who need reliability, incident response, and SLA management.
-**Why now:** Agent platforms are shipping to production, but incident management is 3 years behind. The "PagerDuty for agents" opportunity is wide open.
-**MVP hint:** Agent incident platform: (1) Detect agent failures (2) Auto-categorize severity (3) Suggest remediation actions (4) On-call escalation. $199/agent/month.
-**Why this wins long-term:** Production agents need operational rigor. Be the infrastructure layer that every enterprise agent platform integrates with.
+### AgentOps — Incident Management for AI Agents in Production
+### VoiceForge — Low-Latency Voice API for Real-Time Conversational AI
+### SkillGraph — Dependency Mapping and Visualization for AI Agent Skills
 
 ---
 
-### <span style="color: #FF9800">VoiceForge — Low-Latency Voice API for Real-Time Conversational AI</span>
-**Problem:** MOSS-TTS-Nano shows demand for lightweight on-device TTS, but there's no dedicated low-latency voice API for real-time conversational AI. Most voice APIs have 500ms+ latency.
-**Market:** Companies building real-time voice AI (customer service bots, AI companions, voice assistants).
-**Why now:** Real-time voice AI is exploding, but infrastructure is the bottleneck. Sub-200ms voice is the frontier.
-**MVP hint:** Low-latency voice API: (1) Sub-200ms TTS (2) Real-time STT (3) Voice activity detection. Pay-per-minute, $0.02/minute.
-**Why this wins long-term:** Voice is the next interface. Infrastructure moats are durable — better latency attracts more users, more data improves models.
+## 📅 April 16, 2026
+
+### Fathom 3.0 — AI Meeting Notes Now Bot-Free, in ChatGPT & Claude
+> *"AI meeting notes: now bot-free, in ChatGPT & Claude + more"* — [Product Hunt](https://www.producthunt.com/products/fathom-3-0) · April 15, 2026 · 557 votes
+
+**💡 What this means:**
+- **In plain language:** Fathom released version 3.0 of their AI meeting notes tool — now works directly inside ChatGPT and Claude without requiring a separate bot to join meetings. This marks the shift from "meeting bot" to "AI assistant integration."
+- **For AI founders:** The "meeting AI" category is consolidating around LLM integrations rather than standalone bots. The opportunity: build vertical meeting assistants that work inside specific AI assistants for specific use cases (sales calls, legal depositions, medical consultations).
+
+### Claude Code Routines — Put Claude Code Tasks on Autopilot
+> *"Put Claude Code tasks on autopilot with smart routines"* — [Product Hunt](https://www.producthunt.com/products/claude-code-routines) · April 15, 2026 · 515 votes
+
+**💡 What this means:**
+- **In plain language:** A new tool that lets you schedule and automate Claude Code tasks — essentially cron jobs for your AI coding agent so it can work on recurring tasks without manual triggering.
+- **For AI founders:** This is "CI/CD for AI agents" — the ability to schedule agent work opens up autonomous workflows. The opportunity: build "agent scheduling" infrastructure for teams — nightly code reviews, morning standup generation, weekend security scans.
+
+### Intent (Augment Code) — Describe a Feature and AI Agents Build, Verify, and Ship It
+> *"Describe a feature and AI agents build, verify, and ship it"* — [Product Hunt](https://www.producthunt.com/products/augment-code) · April 15, 2026 · 341 votes
+
+**💡 What this means:**
+- **In plain language:** A platform where you describe what you want in plain language and AI agents autonomously build, test, and ship it — full SDLC handled by agents with human oversight.
+- **For AI founders:** This is the "full agentic SDLC" pattern — agents that do the entire build-test-deploy cycle. The opportunity: build vertical versions for specific development workflows (mobile app shipping, API development, website deployments).
+
+### Lovable Desktop App — Organize Projects with Tabs & Local MCPs
+> *"Organize projects with tabs & power workflows via local MCPs"* — [Product Hunt](https://www.producthunt.com/products/lovable-desktop-app) · April 15, 2026 · 300 votes
+
+**💡 What this means:**
+- **In plain language:** Lovable launched a desktop app with tab-based project organization and support for local MCP servers — enabling developers to run AI-powered workflows offline with their own tools.
+- **For AI founders:** Desktop + local MCP = the "offline AI dev environment" trend. This opens up opportunities for privacy-first AI development tools, air-gapped AI coding, and enterprise AI that stays within corporate firewalls.
+
+### Gemini Robotics ER 1.6 — Google's SOTA Robotics Model
+> *"Google's SOTA robotics model for visual & spatial reasoning!"* — [Product Hunt](https://www.producthunt.com/products/gemini-robotics-er-1-6) · April 15, 2026 · 227 votes
+
+**💡 What this means:**
+- **In plain language:** Google released an updated version of their robotics AI model that can understand visual and spatial context — enabling robots to navigate and interact with the physical world more effectively.
+- **For AI founders:** Physical AI is heating up. The opportunity: build vertical robotics applications using Gemini's visual reasoning — warehouse automation, surgical robotics assistance, autonomous inspection drones.
+
+### fireworks-tech-graph — Claude Code Skill for Production Technical Diagrams
+> *"Claude Code Skill for Production-Quality Technical Diagrams"* — [yizhiyanhua-ai/fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) · April 16, 2026 · 3,257 stars
+
+**💡 What this means:**
+- **In plain language:** A Claude Code skill that uses AI to generate production-quality technical diagrams — flowcharts, architecture diagrams, sequence diagrams — from natural language descriptions.
+- **For AI founders:** Diagram generation is moving from manual (Lucidchart) to AI-generated. The startup angle: build specialized diagram agents for specific domains (API documentation, database schemas, cloud architecture).
+
+### codeburn — Interactive TUI for AI Coding Cost Observability
+> *"Interactive TUI Dashboard for AI Coding Cost Observability"* — [AgentSeal/codeburn](https://github.com/AgentSeal/codeburn) · April 16, 2026 · 2,011 stars
+
+**💡 What this means:**
+- **In plain language:** A terminal-based dashboard that tracks and visualizes the cost of AI coding sessions — showing token usage, API costs, and efficiency metrics in real-time.
+- **For AI founders:** As AI coding agents become more prevalent, "AI cost observability" is a real need. The opportunity: build cost tracking, budgeting, and optimization tools for teams using multiple AI coding assistants.
+
+### MOSS-TTS-Nano — Open-Source Multilingual Tiny Speech Model
+> *"Open-Source Multilingual Tiny Speech Generation Model"* — [OpenMOSS/MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) · April 16, 2026 · 1,186 stars
+
+**💡 What this means:**
+- **In plain language:** An open-source text-to-speech model that's tiny enough to run locally but supports multiple languages — enabling private, offline voice generation.
+- **For AI founders:** Local TTS is becoming viable. The opportunity: build voice applications that run entirely on-device — accessibility tools, personalized voice assistants, offline voice UIs.
 
 ---
 
-### <span style="color: #FF9800">SkillGraph — Dependency Mapping and Visualization for AI Agent Skills</span>
-**Problem:** darwin-skill shows autonomous skill evolution, but there's no way to understand skill dependencies. When you modify one skill, what breaks? What's the relationship between skills?
-**Market:** Teams managing complex AI agent setups with many skills who need to understand dependencies and potential conflicts.
-**Why now:** Skills are multiplying, but dependency management is manual. Visual skill graphs are essential for production agent systems.
-**MVP hint:** Skill dependency visualization: (1) Auto-detect skill relationships (2) Visual dependency graph (3) Impact analysis before changes. $49/team/month.
-**Why this wins long-term:** Complex agent systems need architecture tools. Be the "architectural diagrams" for AI agent skills.
+## 💡 AI Startup Ideas
+
+### <span style="color: #FF9800">ContextLens — Visual Context Manager for Long-Running AI Agents</span>
+**Problem:** AI agents lose context during long tasks because context windows fill up, but existing solutions are either "dump everything" (expensive) or "forget everything" (broken).
+**Market:** Developers building AI agents that run for hours/days (coding agents, research agents, automated traders). The market is anyone building production AI agents — currently thousands of companies, growing to millions.
+**Why now:** Agentic AI is moving from "quick queries" to "long-running tasks." Context management is the critical infrastructure that hasn't been solved for this new paradigm.
+**MVP hint:** A visual dashboard showing what's in an agent's context, with controls to compress, archive, or prioritize specific memories. Shows token savings vs. naive approaches.
+**Why this wins long-term:** Context management is to agents what memory is to humans. Whoever builds the best context infrastructure becomes the "memory layer" for the agentic economy — a platform play with high switching costs.
+
+### <span style="color: #FF9800">AgentHub — Marketplace for Pre-Built Vertical AI Agents</span>
+**Problem:** Companies want AI agents for specific industries (law, medicine, finance) but have to build them from scratch — no marketplace exists for vertical agents.
+**Market:** Enterprises in regulated industries that need compliant, pre-trained AI agents. Initial focus: legal research agents ($3B+ market), medical Scribing agents ($5B+), financial analysis agents ($4B+).
+**Why now:** Generic agents are hitting ceilings in vertical use cases. The pattern of "vertical AI" is established, but no marketplace exists to discover and deploy vertical agents.
+**MVP hint:** A directory of pre-built agents with ratings, compliance certifications, and one-click deployment. Start with 10 high-quality agents in one vertical.
+**Why this wins long-term:** Becomes the "App Store" for enterprise AI agents. Network effects: more agents attract more users, more users attract more developers. High take rate on agent transactions.
+
+### <span style="color: #FF9800">VoiceFlow Studio — No-Code Voice AI Workflow Builder</span>
+**Problem:** Building voice AI applications requires complex audio engineering — silence detection, turn-taking, noise cancellation — making it hard for developers to create voice-first experiences.
+**Market:** Anyone building voice interfaces: customer service ( $15B), voice assistants ($8B), accessibility tools ($2B). Total addressable market $25B+.
+**Why now:** Real-time voice AI is now possible with low-latency APIs. The missing piece is the workflow builder — similar to how Zapier made APIs accessible, VoiceFlow Studio makes voice AI accessible.
+**MVP hint:** Drag-and-drop workflow builder with pre-built audio processing nodes. Connect to any LLM for voice-enabled conversations. One-click deployment to phone, web, or smart speaker.
+**Why this wins long-term:** Voice is the next "touch interface." As AI becomes more capable, voice will replace many screen-based interactions. Building the "voice Zapier" captures value at the infrastructure layer.
